@@ -19,6 +19,4 @@ Este repositório contém uma análise dos blocos de carnaval realizados na cida
 - Pandas  
 - Matplotlib / Seaborn  
 
-## Como acessar
 
-O projeto está disponível publicamente neste repositório. Basta abrir o notebook no Jupyter Notebook ou Google Colab para visualizar a análise.
